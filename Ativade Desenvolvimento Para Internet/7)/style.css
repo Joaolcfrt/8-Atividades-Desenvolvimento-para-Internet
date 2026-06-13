@@ -1,0 +1,166 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator-box {
+    background-color: #1f2937; /* Cinza escuro elegante */
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+    width: 380px;
+    color: #ffffff;
+}
+
+h2 {
+    color: #a855f7; /* Roxo moderno para diferenciar o sistema de vendas */
+    text-align: center;
+    margin: 0 0 5px 0;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #9ca3af;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e5e7eb;
+}
+
+/* Input e Wrapper */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #111827;
+    border: 2px solid #374151;
+    border-radius: 8px;
+    padding: 0 12px;
+    transition: 0.3s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #a855f7; /* Brilha roxo ao clicar */
+}
+
+.currency-prefix {
+    color: #6b7280;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+input[type="number"] {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 12px 0;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Customização do Select (Caixa de opções) */
+select {
+    width: 100%;
+    background-color: #111827;
+    border: 2px solid #374151;
+    border-radius: 8px;
+    padding: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: #a855f7;
+}
+
+/* Botão */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #a855f7 0%, #7e22ce 100%);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Painel de resultado */
+.resultado-card {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #111827;
+    border: 1px solid #374151;
+    display: none;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #d1d5db;
+}
+
+.badge {
+    background-color: #3b0764;
+    color: #d8b4fe;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #374151;
+    margin: 15px 0;
+}
+
+.amount {
+    font-size: 22px;
+    font-weight: bold;
+    color: #22c55e; /* Verde para o preço total */
+    text-shadow: 0 0 10px rgba(34, 197, 94, 0.2);
+}
+
+.subtitle-parcela {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #9ca3af;
+    border-top: 1px dashed #374151;
+    padding-top: 8px;
+}

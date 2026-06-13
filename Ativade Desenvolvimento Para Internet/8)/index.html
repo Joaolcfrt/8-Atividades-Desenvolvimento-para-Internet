@@ -1,0 +1,48 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Pagamentos - Professores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="calculator-box">
+    <h2>Folha de Pagamento</h2>
+    <p class="subtitle">Calcule o salário mensal do docente com base no nível e horas semanais.</p>
+    
+    <div class="form-group">
+        <label for="nivelProfessor">Nível do Professor</label>
+        <select id="nivelProfessor">
+            <option value="1">Nível 1 - R$ 12,00 / hora</option>
+            <option value="2">Nível 2 - R$ 17,00 / hora</option>
+            <option value="3">Nível 3 - R$ 25,00 / hora</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label for="quantidadeHoras">Horas/Aula Semanais</label>
+        <div class="input-wrapper">
+            <input type="number" id="quantidadeHoras" placeholder="Ex: 20" min="1" step="1">
+            <span class="input-suffix">hrs</span>
+        </div>
+    </div>
+    <button onclick="calcularSalario()">Calcular Salário</button>
+    
+    <div id="painelResultado" class="resultado-card">
+        <div class="result-row">
+            <span>Valor da Hora/Aula:</span>
+            <strong id="resValorHora">R$ 0,00</strong>
+        </div>
+        <div class="result-row">
+            <span>Aulas Semanais:</span>
+            <strong id="resHoras" class="badge">0 hrs</strong>
+        </div>
+        <hr>
+        <div class="result-row">
+            <span>Salário Mensal Estimado:</span>
+            <span id="resSalario" class="amount">R$ 0,00</span>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

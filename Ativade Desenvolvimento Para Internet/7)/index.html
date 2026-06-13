@@ -1,0 +1,60 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Vendas - Caixa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator-box">
+    <h2>Sistema de Vendas</h2>
+    <p class="subtitle">Selecione a condição de pagamento para calcular o valor final.</p>
+    
+    <!-- Campo do Preço de Etiqueta -->
+    <div class="form-group">
+        <label for="precoEtiqueta">Preço de Etiqueta</label>
+        <div class="input-wrapper">
+            <span class="currency-prefix">R$</span>
+            <input type="number" id="precoEtiqueta" placeholder="0,00" min="0" step="0.01">
+        </div>
+    </div>
+    
+    <!-- Seleção da Condição de Pagamento -->
+    <div class="form-group">
+        <label for="condicaoPagamento">Condição de Pagamento</label>
+        <select id="condicaoPagamento">
+            <option value="a">a) À vista (Dinheiro/Cheque) - 10% Desconto</option>
+            <option value="b">b) À vista (Cartão de Crédito) - 15% Desconto</option>
+            <option value="c">c) 2x (Cartão) - Preço Normal Sem Juros</option>
+            <option value="d">d) 2x (Cartão) - Preço Normal + 10% Juros</option>
+        </select>
+    </div>
+    
+    <button onclick="calcularVenda()">Calcular Total</button>
+    
+    <!-- Painel de Resultado -->
+    <div id="painelResultado" class="resultado-card">
+        <div class="result-row">
+            <span>Preço Original:</span>
+            <strong id="resOriginal">R$ 0,00</strong>
+        </div>
+        <div class="result-row">
+            <span>Modificação/Ajuste:</span>
+            <strong id="resModificacao" class="badge">0%</strong>
+        </div>
+        <hr>
+        <div class="result-row">
+            <span>Valor Total a Pagar:</span>
+            <span id="resTotal" class="amount">R$ 0,00</span>
+        </div>
+        <div id="rowParcelas" class="result-row subtitle-parcela" style="display: none;">
+            <span>Valor por parcela:</span>
+            <strong id="resParcelado">2x de R$ 0,00</strong>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

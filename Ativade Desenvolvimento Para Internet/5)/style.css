@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Caixa principal inspirada em interfaces modernas de aplicativos */
+.calculator-box {
+    background-color: #111827; /* Fundo escuro elegante */
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 10px 10px -5px rgba(0, 0, 0, 0.4);
+    width: 360px;
+    color: #ffffff;
+}
+
+h2 {
+    color: #38bdf8; /* Azul neon/piscina */
+    text-align: center;
+    margin: 0 0 5px 0;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #9ca3af;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #e5e7eb;
+}
+
+/* Customização do campo de digitação com o "R$" fixo do lado */
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    background-color: #1f2937;
+    border: 2px solid #374151;
+    border-radius: 8px;
+    padding: 0 12px;
+    transition: 0.3s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #38bdf8; /* Brilha azul ao clicar */
+}
+
+.currency-prefix {
+    color: #6b7280;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+input[type="number"] {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 12px 0;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Botão com efeito de transição e mudança de cor */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px); /* Efeito de flutuar levemente */
+    opacity: 0.9;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Painel de resultado que aparece com uma animação suave */
+.resultado-card {
+    margin-top: 25px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    display: none; /* Começa escondido */
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #d1d5db;
+}
+
+.badge {
+    background-color: #1e3a8a;
+    color: #60a5fa;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #374151;
+    margin: 15px 0;
+}
+
+.result-row.total {
+    margin-bottom: 0;
+    color: #ffffff;
+}
+
+.amount {
+    font-size: 22px;
+    font-weight: bold;
+    color: #4ade80; /* Verde sucesso para o dinheiro ganho */
+    text-shadow: 0 0 10px rgba(74, 222, 128, 0.2);
+}

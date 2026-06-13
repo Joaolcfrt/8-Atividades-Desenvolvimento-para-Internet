@@ -1,0 +1,51 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comanda Eletrônica - Lanchonete</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Cardápio da Lanchonete</h2>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Especificação</th>
+                <th>Código</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Cachorro Quente</td><td>100</td><td>R$ 11,20</td></tr>
+            <tr><td>Bauru Simples</td><td>101</td><td>R$ 12,30</td></tr>
+            <tr><td>Bauru com Ovo</td><td>102</td><td>R$ 14,20</td></tr>
+            <tr><td>Hambúrguer</td><td>103</td><td>R$ 13,50</td></tr>
+            <tr><td>Cheeseburguer</td><td>104</td><td>R$ 15,30</td></tr>
+            <tr><td>Refrigerante</td><td>105</td><td>R$ 5,00</td></tr>
+        </tbody>
+    </table>
+
+    <div class="form-group">
+        <label for="codigoItem">Código do Item:</label>
+        <input type="number" id="codigoItem" placeholder="Ex: 100">
+    </div>
+
+    <div class="form-group">
+        <label for="quantidadeItem">Quantidade:</label>
+        <input type="number" id="quantidadeItem" placeholder="Ex: 2" min="1">
+    </div>
+
+    <button onclick="calcularPedido()">Calcular Total</button>
+
+    <div id="painelTotal" class="total-box">
+        <p class="total-title" id="nomeItem">Item selecionado</p>
+        <p class="total-valor" id="valorPago">R$ 0,00</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
